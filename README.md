@@ -26,6 +26,7 @@ Open-loop simulation completed in LTspice. Hardware not yet built.
 - The startup surge shows that soft start is needed
 
 ##Output Voltage![Output voltage](output_voltage.png)
+
 ##Input Voltage![Inductor current](input_current.png)
 
 ## Next steps
