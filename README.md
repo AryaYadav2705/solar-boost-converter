@@ -25,8 +25,8 @@ Open-loop simulation completed in LTspice. Hardware not yet built.
   then averages about 0.5 A
 - The startup surge shows that soft start is needed
 
-![Output voltage](output_voltage.png)
-![Inductor current](input_current.png)
+#Output Voltage![Output voltage](output_voltage.png)
+#Input Voltage![Inductor current](input_current.png)
 
 ## Next steps
 - Simulate a 12 V panel to 24 V version
